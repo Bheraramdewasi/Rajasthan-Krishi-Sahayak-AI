@@ -20,4 +20,4 @@
 * 
 
 ---
-**Developer:** Bheraram Dewasi (Udaipur, Rajasthan)
+**Developer:** Bheraram Dewasi (Rajasthan, pali)
